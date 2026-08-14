@@ -43,9 +43,72 @@
   animation: gi-tagline 450ms 1250ms cubic-bezier(0.23, 1, 0.32, 1) both;
 }
 
-.lockup-mark img,
 img.lockup-word {
   filter: var(--mark-filter);
+}
+
+/* ── Access section ──────────────────────────────────────────────
+   Sits directly beneath the tagline, same centered column, same
+   token set. No new colors, no new type scale. */
+
+.access-line {
+  margin: 40px 0 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--foreground);
+}
+
+.access-form {
+  display: flex;
+  gap: 8px;
+  margin: 20px 0 0;
+  width: 100%;
+  max-width: 340px;
+}
+
+.access-input {
+  flex: 1;
+  min-width: 0;
+  font: inherit;
+  font-size: 14px;
+  color: var(--foreground);
+  background: var(--background);
+  border: 1px solid #d4d4d8;
+  border-radius: 6px;
+  padding: 11px 14px;
+}
+.access-input::placeholder {
+  color: var(--tagline);
+}
+.access-input:focus {
+  outline: none;
+  border-color: var(--foreground);
+}
+
+.access-button {
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--background);
+  background: var(--foreground);
+  border: none;
+  border-radius: 6px;
+  padding: 11px 18px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.access-button:hover {
+  opacity: 0.85;
+}
+
+.access-code {
+  margin: 16px 0 0;
+  font-size: 13px;
+  color: var(--tagline);
+}
+.access-code a {
+  color: var(--foreground);
+  text-decoration: underline;
 }
 
 @keyframes gi-tagline {
@@ -71,6 +134,7 @@ img.lockup-word {
 }
 .lockup-spin {
   display: block;
+  color: var(--foreground);
   will-change: transform;
   animation: gi-spin 1350ms 150ms both;
 }
