@@ -1,3 +1,8 @@
+> **ARCHIVED — August 24, 2026**
+>
+> This repository contains an earlier iteration of Good Internet and is preserved
+> for historical reference. It is no longer the active Good Internet web project.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
